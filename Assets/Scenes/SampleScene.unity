@@ -369,7 +369,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 607923001}
-  - component: {fileID: 607923000}
+  - component: {fileID: 607923002}
   m_Layer: 0
   m_Name: ButtonSpawner
   m_TagString: Untagged
@@ -377,19 +377,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &607923000
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 607922999}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 370d0b43a1eef5548902d6d182119e3b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ButtonSpawner
-  buttonRect: {fileID: 851830785}
 --- !u!4 &607923001
 Transform:
   m_ObjectHideFlags: 0
@@ -405,6 +392,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &607923002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 607922999}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 370d0b43a1eef5548902d6d182119e3b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSpawner
+  buttonRect: {fileID: 851830785}
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
@@ -686,7 +686,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   resultText: {fileID: 817367572}
   resultPanel: {fileID: 894881902}
-  buttonRect: {fileID: 0}
+  buttonRect: {fileID: 851830785}
   power: 0
   gameTime: 5
 --- !u!1 &851830784
@@ -849,7 +849,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1f0f700ec04451a42a8c7b91d8f6a8b4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LogViewer
-  logText: {fileID: 1776825192}
+  logText: {fileID: 0}
 --- !u!1 &894881902
 GameObject:
   m_ObjectHideFlags: 0
