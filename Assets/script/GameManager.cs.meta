@@ -1,2 +1,16 @@
 fileFormatVersion: 2
 guid: 2a0bc5abe56793c42b884e6c4ebb5928
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - resultText: {instanceID: 0}
+  - resultPanel: {instanceID: 0}
+  - buttonRect: {instanceID: 0}
+  - audioSource: {instanceID: 0}
+  - breakSE: {fileID: 8300000, guid: 03308d0e1c8437940b430f318e7b0612, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
